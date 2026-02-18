@@ -20,12 +20,10 @@ Key Contributions
 - `williams_2025_paper.pdf` - Full working paper (SFI-25-012)
 
 Verification
-The claims regarding the Munthazar Protocol can be independently verified at:
-- GitHub: github.com/drmnz786/munthazar-protocol
-- Bitcoin Block 581,558: https://www.blockchain.com/explorer/blocks/btc/581558
+The claims regarding can be independently verified 
 
 License
 MIT
 
 ### Contact
-For inquiries: williams.sfi@protonmail.com (temporary)
+For inquiries: williams.sfi@protonmail.com 
